@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0047AB">
+  <title>Volunteer Availability | Kwari E-Market</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="brand-mark">K</div>
+      <p class="eyebrow">KWARI E-MARKET</p>
+      <h1>Volunteer Availability</h1>
+      <p class="tagline">TRADE KWARI, CLOTHE THE WORLD</p>
+
+      <div class="event-box">
+        <span class="event-label">VOLUNTEER MEETING</span>
+        <strong>Tuesday, 29 December 2026</strong>
+        <span class="event-time">10:00 AM</span>
+      </div>
+
+      <p class="intro">
+        Please confirm whether you can make it.
+        Submit one response using your own phone number.
+      </p>
+
+      <form id="availabilityForm">
+        <label for="fullName">Full name</label>
+        <input id="fullName" name="fullName" type="text"
+          placeholder="Enter your full name" required>
+
+        <label for="phoneNumber">Phone number</label>
+        <input id="phoneNumber" name="phoneNumber" type="tel"
+          placeholder="Enter your phone number" required>
+
+        <fieldset>
+          <legend>Can you attend on Tuesday at 10:00 AM?</legend>
+
+          <label class="choice">
+            <input type="radio" name="availability" value="YES" required>
+            <span><strong>Yes</strong><small>I confirm I'll be there.</small></span>
+          </label>
+
+          <label class="choice">
+            <input type="radio" name="availability" value="NO">
+            <span><strong>No</strong><small>I won't be able to attend.</small></span>
+          </label>
+
+          <label class="choice">
+            <input type="radio" name="availability" value="NOT SURE">
+            <span><strong>Not sure</strong><small>I'll confirm later.</small></span>
+          </label>
+        </fieldset>
+
+        <button id="submitButton" type="submit">Submit response</button>
+        <p id="message" class="message" role="status"></p>
+      </form>
+
+      <p class="privacy-note">
+        Your details will be used to organize this volunteer meeting.
+      </p>
+    </section>
+
+    <footer>© Kwari E-Market</footer>
+  </main>
+</body>
+</html>
