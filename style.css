@@ -1,0 +1,216 @@
+
+:root {
+  --blue: #0047AB;
+  --navy: #002D72;
+  --gold: #D4AF37;
+  --ink: #17243a;
+  --muted: #65738a;
+  --line: #dce5f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: var(--ink);
+  background: #f2f6fc;
+}
+
+.page {
+  width: min(100% - 28px, 560px);
+  margin: 42px auto 24px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e5ebf4;
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 18px 55px rgba(20,49,91,.10);
+}
+
+.brand-mark {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  border-radius: 16px;
+  background: var(--blue);
+  color: white;
+  font-size: 28px;
+  font-weight: 800;
+  border-bottom: 4px solid var(--gold);
+}
+
+.eyebrow, h1, .tagline {
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: .16em;
+}
+
+h1 {
+  color: var(--navy);
+  font-size: 32px;
+}
+
+.tagline {
+  color: #8b6b13;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .09em;
+}
+
+.event-box {
+  display: grid;
+  gap: 8px;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #d7e4f7;
+  border-radius: 16px;
+  background: #f3f7fe;
+}
+
+.event-label {
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.event-box strong {
+  color: var(--navy);
+  font-size: 17px;
+}
+
+.event-time {
+  color: var(--blue);
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.intro {
+  margin: 22px 0;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.6;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+form > label, legend {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="tel"] {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  font: inherit;
+}
+
+fieldset {
+  display: grid;
+  gap: 10px;
+  margin: 15px 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  margin-bottom: 10px;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.choice:has(input:checked) {
+  border-color: var(--blue);
+  background: #f3f7fe;
+}
+
+.choice input {
+  accent-color: var(--blue);
+  width: 18px;
+  height: 18px;
+}
+
+.choice span {
+  display: grid;
+  gap: 3px;
+}
+
+.choice strong {
+  color: var(--navy);
+}
+
+.choice small {
+  color: var(--muted);
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 12px;
+  color: white;
+  background: var(--blue);
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--navy);
+}
+
+button:disabled {
+  opacity: .65;
+}
+
+.message {
+  min-height: 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.message.success {
+  color: #187344;
+}
+
+.message.error {
+  color: #b42318;
+}
+
+.privacy-note, footer {
+  color: var(--muted);
+  text-align: center;
+  font-size: 11px;
+}
+
+@media (max-width: 420px) {
+  .page { margin-top: 16px; }
+  .card { padding: 22px; }
+}
